@@ -1,0 +1,25 @@
+{
+  "team": "Example support team",
+  "system": "CRM",
+  "shifts": {
+    "C8":  { "start": "08:00", "end": "16:00", "kind": "day",     "label": "Chats 8–16" },
+    "C16": { "start": "16:00", "end": "00:00", "kind": "evening", "label": "Chats 16–24" },
+    "M8":  { "start": "08:00", "end": "16:00", "kind": "day",     "label": "Mail 8–16" },
+    "N":   { "start": "00:00", "end": "08:00", "kind": "night",   "label": "Night 0–8" }
+  },
+  "off_codes": { "X": "day off by request", "VAC": "vacation", "SICK": "sick leave", "": "free" },
+  "coverage": {
+    "weekday": { "C8": 2, "C16": 2, "M8": 1, "N": 1 },
+    "weekend": { "C8": 1, "C16": 1, "M8": 1, "N": 1 },
+    "holiday": null
+  },
+  "limits": {
+    "max_shifts_per_month": 21,
+    "max_consecutive_days": 5,
+    "max_consecutive_nights": 2,
+    "min_rest_hours": 11,
+    "no_shift_day_before_night": true
+  },
+  "people": {},
+  "holidays_like_weekend": true
+}

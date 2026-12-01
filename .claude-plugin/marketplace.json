@@ -1,0 +1,5 @@
+{
+  "name": "shift-planner",
+  "owner": { "name": "Anastasiia Zabusyk" },
+  "plugins": [{ "name": "shift-planner", "source": "./" }]
+}

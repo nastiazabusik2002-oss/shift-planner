@@ -1,0 +1,5 @@
+{
+  "name": "shift-planner",
+  "version": "0.2.0",
+  "description": "Builds a monthly team shift schedule from employee wishes, vacations and past schedules — reads them from any CRM/HR system (link via Claude in Chrome, export, screenshot, text or API) and, after explicit approval, can enter the shifts back into it."
+}
